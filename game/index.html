@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mira and the Tide Lantern</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #14101c;
+    height: 100%;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, serif;
+    color: #fdf6e3;
+  }
+  h1 {
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin: 0 0 10px 0;
+    color: #ffd98a;
+  }
+  #game {
+    width: 1280px;
+    height: 800px;
+    max-width: 100vw;
+    max-height: calc(100vh - 60px);
+    background: #2c2350;
+    border: 2px solid #f2c14e;
+    border-radius: 6px;
+    cursor: default;
+  }
+  p.hint {
+    font-size: 14px;
+    font-style: italic;
+    color: rgba(253, 246, 227, 0.7);
+    margin: 10px 0 0 0;
+  }
+  /* Screenshot shots: the canvas alone fills the frame, no page
+     chrome, so the shot is exactly the game at 1280x800. */
+  body.shot {
+    justify-content: flex-start;
+  }
+  body.shot h1, body.shot p.hint {
+    display: none;
+  }
+  body.shot #game {
+    max-width: 100vw;
+    max-height: 100vh;
+    border: none;
+    border-radius: 0;
+  }
+</style>
+</head>
+<body>
+<h1 id="title">Mira and the Tide Lantern</h1>
+<canvas id="game" width="1280" height="800"></canvas>
+<p class="hint">Click anywhere to walk. Click a person or object to use it. Click an inventory object, then a hotspot, to use it there.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
